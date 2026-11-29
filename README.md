@@ -83,3 +83,5 @@ server.ts             # Express entry point
 | Dead code cleanup — unused imports, props, exports removed | Done | 100% |
 
 **Overall: 100% complete**
+
+**Note** : Trying Rust Anything skills over this project to rewrite 
